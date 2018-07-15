@@ -16,13 +16,13 @@ With those steps done, you should be able to just use the option "Listen to Soun
 
 ### Graphics & Input 
 
-For [Graphic & Input Management](https://github.com/Insayne84/Launchbox-Soundtrack-Player/wiki/Graphics-&-Input), you can access that through the [Configuration Utility][config] by clicking the corresponding button.
+For [Graphic & Input Management](https://github.com/MadPandaDEV/Launchbox-Soundtrack-Player/wiki/Graphics-&-Input), you can access that through the [Configuration Utility][config] by clicking the corresponding button.
 
 ### Controls
 
 For a Quick reference, i suggest you read the [Default Controls][Controls] to know how to use the Player once it's running.
 
-[Controls]: https://github.com/Insayne84/Launchbox-Soundtrack-Player/wiki/Controls
-[config]: https://github.com/Insayne84/Launchbox-Soundtrack-Player/wiki/Configuration-Utility
+[Controls]: https://github.com/MadPandaDEV/Launchbox-Soundtrack-Player/wiki/Controls
+[config]: https://github.com/MadPandaDEV/Launchbox-Soundtrack-Player/wiki/Configuration-Utility
 [unblockdll]: https://www.thewindowsclub.com/fix-windows-blocked-access-file
 
