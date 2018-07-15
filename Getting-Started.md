@@ -1,0 +1,28 @@
+# Installation
+
+* Download the latest release, and unzip its contents into your Launchbox Folder (leaving the directory structure intact).
+* You may need to [Unblock the SoundtrackPlayerPlugin.dll][unblockdll] in order for the Plugin to load.
+
+### Quick Setup
+
+Use the [Configuration Utility][config] to configure the application. 
+
+You only need to set the 3 Paths correctly:
+* Soundtrack Folder
+* Background Folder
+* Soundtrack Executable
+
+With those steps done, you should be able to just use the option "Listen to Soundtrack" from within Launchbox. _(Only available if you have Mp3 Files in the proper Directory)_. Further fine-tuning is possible using the  [Configuration Utility][config].
+
+### Graphics & Input 
+
+For [Graphic & Input Management](https://github.com/Insayne84/Launchbox-Soundtrack-Player/wiki/Graphics-&-Input), you can access that through the [Configuration Utility][config] by clicking the corresponding button.
+
+### Controls
+
+For a Quick reference, i suggest you read the [Default Controls][Controls] to know how to use the Player once it's running.
+
+[Controls]: https://github.com/Insayne84/Launchbox-Soundtrack-Player/wiki/Controls
+[config]: https://github.com/Insayne84/Launchbox-Soundtrack-Player/wiki/Configuration-Utility
+[unblockdll]: https://www.thewindowsclub.com/fix-windows-blocked-access-file
+
