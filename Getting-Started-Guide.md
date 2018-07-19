@@ -1,16 +1,17 @@
 # Installation
 
-* Download the latest release, and unzip its contents into your Launchbox Folder (leaving the directory structure intact).
+* Download the latest release, and run the Setup. During Setup, choose your Launchbox Folder as the destination folder.
 * You may need to [Unblock the SoundtrackPlayerPlugin.dll][unblockdll] in order for the Plugin to load.
+* Once Install, do run both Configuration utility, and Graphic Setup.
 
 ### Quick Setup
 
 Use the [Configuration Utility][config] to configure the application. 
 
 You only need to set the 3 Paths correctly:
-* Soundtrack Folder
-* Background Folder
-* Soundtrack Executable
+* Soundtrack Folder 
+* Background Folder 
+* Soundtrack Executable 
 
 With those steps done, you should be able to just use the option "Listen to Soundtrack" from within Launchbox. _(Only available if you have Mp3 Files in the proper Directory)_. Further fine-tuning is possible using the  [Configuration Utility][config].
 
