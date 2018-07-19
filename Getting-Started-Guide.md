@@ -13,7 +13,9 @@ You only need to set the 3 Paths correctly:
 * Background Folder 
 * Soundtrack Executable 
 
-With those steps done, you should be able to just use the option "Listen to Soundtrack" from within Launchbox. _(Only available if you have Mp3 Files in the proper Directory)_. Further fine-tuning is possible using the  [Configuration Utility][config].
+With those steps done, you should be able to just use the option "Listen to Soundtrack" from within Launchbox. _(Only available if you have Mp3 Files in the proper Directory)_. Normally, if you did not uncheck it, the Graphic & Input Manager will start now. Just set your resolution, and video mode to your liking, hit play. This should give an error and automatically exit within 3 Seconds. This is fine, you are setup now!.
+
+Further fine-tuning is possible using the  [Configuration Utility][config].
 
 ### Graphics & Input 
 
