@@ -2,7 +2,7 @@
 
 * Download the latest release, and run the Setup. During Setup, choose your Launchbox Folder as the destination folder.
 * You may need to [Unblock the SoundtrackPlayerPlugin.dll][unblockdll] in order for the Plugin to load.
-* Once Install, do run both Configuration utility, and Graphic Setup.
+* Once Installed, do run both Configuration utility, and Graphic Setup as the setup suggests.
 
 ### Quick Setup
 
